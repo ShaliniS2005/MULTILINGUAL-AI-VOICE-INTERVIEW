@@ -1,4 +1,6 @@
 
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -7,20 +9,12 @@ from app.config.database import (
     create_database_indexes
 )
 
-# Import API routers
 from app.routes.auth_routes import router as auth_router
-
-from app.routes.resume_routes import (
-    router as resume_router
-)
-
+from app.routes.resume_routes import router as resume_router
 from app.routes.resume_analysis_routes import (
     router as resume_analysis_router
 )
-
-from app.routes.interview_routes import (
-    router as interview_router
-)
+from app.routes.interview_routes import router as interview_router
 
 
 # Create FastAPI application
@@ -32,31 +26,29 @@ app = FastAPI(
 
 
 # CORS Configuration
+frontend_url = os.getenv("FRONTEND_URL", "").rstrip("/")
+
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173"
+]
+
+if frontend_url:
+    allowed_origins.append(frontend_url)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
 
 
-# Register Authentication Routes
+# Register API routers
 app.include_router(auth_router)
-
-
-# Register Resume Upload Routes
 app.include_router(resume_router)
-
-
-# Register Resume Analysis Routes
 app.include_router(resume_analysis_router)
-
-
-# Register Interview Management Routes
 app.include_router(interview_router)
 
 
@@ -65,14 +57,11 @@ app.include_router(interview_router)
 def startup_event():
 
     if check_database_connection():
-
         create_database_indexes()
-
         print("Database Connected Successfully!")
         print("Database indexes created successfully!")
 
     else:
-
         print("Warning: MongoDB is not connected!")
 
 
