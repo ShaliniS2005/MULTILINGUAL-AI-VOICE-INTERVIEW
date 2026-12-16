@@ -1,0 +1,393 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5ff;
+  color: #1c2340;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+.navbar h2 {
+  color: #5946d2;
+  font-size: 28px;
+}
+
+.navbar span {
+  color: #666;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 70px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #f1efff, #e8f5ff);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: #5946d2;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.description {
+  color: #687087;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.languages span {
+  background: white;
+  color: #5946d2;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #5946d2;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button.secondary {
+  background: white;
+  color: #5946d2;
+  border: 1px solid #5946d2;
+}
+
+.info-card {
+  width: 340px;
+  max-width: 100%;
+  padding: 28px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h2 {
+  font-size: 21px;
+  margin-bottom: 25px;
+}
+
+.step {
+  background: #f3f1ff;
+  padding: 16px;
+  margin-bottom: 13px;
+  border-radius: 9px;
+  color: #5141bd;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 45px 6%;
+  }
+
+  .navbar {
+    padding: 0 6%;
+  }
+}
+/* Authentication Page */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #101b3d, #334b80);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 18px;
+  background: white;
+  color: #17213c;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.auth-card h2 {
+  margin: 20px 0 10px;
+}
+
+.auth-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.auth-card form button {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #5269e8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #5269e8;
+  cursor: pointer;
+}
+
+.auth-message {
+  margin-top: 15px;
+  color: #2563eb !important;
+  overflow-wrap: anywhere;
+}
+
+.auth-switch {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.auth-switch button {
+  margin-left: 8px;
+  border: none;
+  background: transparent;
+  color: #5269e8;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.dashboard .info-card {
+  margin-top: 30px;
+  padding: 25px;
+}
+
+/* AI Interview Screen */
+
+.interview-page {
+  min-height: 100vh;
+  padding: 35px 20px;
+  background: linear-gradient(135deg, #e8efff, #f8eaff);
+}
+
+.interview-container {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(30, 40, 90, 0.12);
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #4b46a5;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.interview-heading {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.interview-heading h1 {
+  color: #29245f;
+  margin-bottom: 10px;
+}
+
+.interview-heading p {
+  color: #666;
+}
+
+.interview-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.interview-form label,
+.question-card label {
+  font-weight: 600;
+  color: #333;
+  margin-top: 8px;
+}
+
+.interview-form input,
+.interview-form select,
+.question-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5d5e5;
+  border-radius: 9px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background: white;
+}
+
+.interview-form input:focus,
+.interview-form select:focus,
+.question-card textarea:focus {
+  outline: 2px solid #7770d8;
+}
+
+.start-interview-button {
+  margin-top: 18px;
+  padding: 14px;
+  background: #5146c8;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.start-interview-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.question-progress {
+  margin: 25px 0 15px;
+  color: #5146c8;
+  font-weight: 700;
+}
+
+.question-card {
+  padding: 25px;
+  border: 1px solid #e1def5;
+  border-radius: 15px;
+  background: #fbfaff;
+}
+
+.question-category {
+  color: #5146c8;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.question-card h2 {
+  color: #28254d;
+  font-size: 21px;
+  line-height: 1.6;
+  margin: 18px 0 25px;
+}
+
+.question-card textarea {
+  margin-top: 12px;
+  resize: vertical;
+}
+
+.question-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.question-navigation button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #5146c8;
+  color: white;
+  cursor: pointer;
+}
+
+.question-navigation button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.interview-error {
+  color: #c62828;
+  margin-top: 15px;
+}
+
+.interview-note {
+  color: #777;
+  font-size: 12px;
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
