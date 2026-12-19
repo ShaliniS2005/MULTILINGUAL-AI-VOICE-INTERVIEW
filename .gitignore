@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+**/.env
+
+# Build & test artifacts
+dist/
+frontend/dist/
+.pytest_cache/
+backend/.pytest_cache/
+backend/uploads/
+
+# Editor files
+.vscode/
+.idea/
